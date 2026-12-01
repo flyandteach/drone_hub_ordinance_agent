@@ -1,7 +1,166 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-12-01",
   "scope": "United States commercial drone package delivery, drone hubs/ports/PADDCs, community impacts, local land-use actions, state law, FAA/NEPA actions, litigation and administrative challenges.",
   "events": [
+    {
+      "id": "FL-JACKSONVILLE-2026-11-19",
+      "date": "2026-11-19",
+      "jurisdiction": "Jacksonville",
+      "state": "FL",
+      "operator": "Amazon Prime Air",
+      "category": "Local permit / approval",
+      "title": "Landing site and setback deviation approved",
+      "summary": "Reported approval of cases E-26-45 and AD-26-56 at 7489 Commonwealth Avenue; requested setback reduced from 500 to 29 feet. Final conditions not independently confirmed.",
+      "status": "Approval reported",
+      "source_name": "DroneXL / Jax Daily Record",
+      "source_url": "https://dronexl.co/2026/11/20/amazon-jacksonville-drone-pad-setback-500-feet-29-planning-commission/",
+      "source_type": "Reporting on municipal records",
+      "issue_tags": [
+        "setback"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "WA-TACOMA-2026-11-19",
+      "date": "2026-11-19",
+      "jurisdiction": "Tacoma",
+      "state": "WA",
+      "operator": "Zipline",
+      "category": "Local permit / application",
+      "title": "Four-charger hub applications filed",
+      "summary": "BLDCA26-0367 and SDEV26-0342 at 4810 Center Street reported pending intake November 23; no local approval or Seattle EA decision verified.",
+      "status": "Applications filed",
+      "source_name": "DroneXL / News Tribune",
+      "source_url": "https://dronexl.co/2026/11/23/zipline-tacoma-drone-charging-hub-permit-faa-seattle-pending/",
+      "source_type": "Reporting on municipal records",
+      "issue_tags": [
+        "permit",
+        "charging hub"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "IA-BONDURANT-2026-11-16",
+      "date": "2026-11-16",
+      "jurisdiction": "Bondurant",
+      "state": "IA",
+      "operator": "Amazon Prime Air",
+      "category": "Local permit / approval",
+      "title": "Site plan approved subject to sound study",
+      "summary": "Council approved launch site at 500 32nd Street SW subject to sound study, according to reporting on council materials.",
+      "status": "Conditional approval reported",
+      "source_name": "DroneXL",
+      "source_url": "https://dronexl.co/2026/11/18/amazon-bondurant-iowa-drone-hub-sound-study-condition/",
+      "source_type": "Reporting on municipal records",
+      "issue_tags": [
+        "noise",
+        "site plan"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "MA-WESTBORO-2026-11-10",
+      "date": "2026-11-10",
+      "jurisdiction": "Westborough",
+      "state": "MA",
+      "operator": "Amazon Prime Air",
+      "category": "Local permit / withdrawal",
+      "title": "Site plan withdrawn without prejudice",
+      "summary": "Planning Board accepted withdrawal of 64 Otis Street application; zoning officer vacated earlier determination November 2; appeal continued to December 7.",
+      "status": "Withdrawn; appeal pending",
+      "source_name": "Town of Westborough",
+      "source_url": "https://www.westboroughma.gov/1541/Prime-Air-Drone-Delivery-Service-Applica",
+      "source_type": "Municipal government",
+      "issue_tags": [
+        "zoning",
+        "appeal"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "TN-AR-WING-2026-11-10",
+      "date": "2026-11-10",
+      "jurisdiction": "Memphis metropolitan area",
+      "state": "TN / AR",
+      "operator": "Wing / Walmart",
+      "category": "Operational launch",
+      "title": "Memphis-area service launches",
+      "summary": "Wing announced service from three Walmart stores in Bartlett, Cordova and West Memphis.",
+      "status": "Launched per operator",
+      "source_name": "Wing",
+      "source_url": "https://wing.com/news/wing-brings-a-new-rhythm-to-errands-in-memphis-delivering-by-drone-in-minutes",
+      "source_type": "Company announcement",
+      "issue_tags": [
+        "launch"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "AZ-ZIPLINE-2026-11-09",
+      "date": "2026-11-09",
+      "jurisdiction": "Phoenix / Tucson",
+      "state": "AZ",
+      "operator": "Zipline",
+      "category": "FAA / NEPA",
+      "title": "Arizona draft EA",
+      "summary": "FAA proposal covers up to 65 chargers and 1,300 dropboxes per metro, modeled maximum 65,000 deliveries daily per metro; comments due December 9.",
+      "status": "Draft; comments open",
+      "source_name": "FAA",
+      "source_url": "https://www.faa.gov/uas/advanced_operations/nepa_and_drones",
+      "source_type": "Federal government",
+      "issue_tags": [
+        "NEPA",
+        "noise"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "TX-KATY-2026-11-09",
+      "date": "2026-11-09",
+      "jurisdiction": "Katy",
+      "state": "TX",
+      "operator": "Zipline",
+      "category": "Local ordinance / zoning",
+      "title": "Site-specific zoning approved",
+      "summary": "Council approved zoning for six charging structures at West Ten Business Park; construction permits remain necessary. Safety and privacy questions raised.",
+      "status": "Zoning approved",
+      "source_name": "Houston Chronicle",
+      "source_url": "https://www.houstonchronicle.com/neighborhood/katy/article/katy-zipline-drone-delivery-hub-22523439.php",
+      "source_type": "Local reporting",
+      "issue_tags": [
+        "zoning",
+        "privacy",
+        "safety"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
+    {
+      "id": "TX-ROCKWALL-2026-11-02",
+      "date": "2026-11-02",
+      "jurisdiction": "Rockwall",
+      "state": "TX",
+      "operator": "Zipline",
+      "category": "Local permit / application",
+      "title": "Specific-use permit considered",
+      "summary": "Municipal packet identifies Z2026-050 at 909–927 E IH-30. Subsequent denial reported by secondary tracker; final minutes not retrieved.",
+      "status": "Application verified; denial not independently confirmed",
+      "source_name": "City of Rockwall",
+      "source_url": "https://www.rockwall.com/Meetings/CouncilAgendas/2026/COUNCILPACKET%20-%2011022026.pdf#page=102",
+      "source_type": "Municipal government",
+      "issue_tags": [
+        "zoning",
+        "permit"
+      ],
+      "verified": true,
+      "verified_on": "2026-12-01"
+    },
     {
       "id": "US-PART108-2026-10-29",
       "date": "2026-10-29",
@@ -11,7 +170,7 @@
       "category": "FAA / rulemaking",
       "title": "Part 108 BVLOS final rule remains under OIRA review in late October",
       "summary": "The federal OIRA regulatory-review dashboard continued to list FAA RIN 2120-AL82, Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations, as Pending Review, received July 10, 2026. No final Part 108 rule was identified as published by the October 29 check; proposed authority is not yet effective.",
-      "status": "Final-rule review pending; not yet in effect",
+      "status": "OIRA pending review as checked December 1",
       "source_name": "Office of Information and Regulatory Affairs (reginfo.gov)",
       "source_url": "https://www.reginfo.gov/public/jsp/EO/eoListingChart.jsp",
       "source_type": "Federal regulatory register",
@@ -23,7 +182,8 @@
         "OIRA"
       ],
       "verified": true,
-      "verified_on": "2026-11-01"
+      "verified_on": "2026-12-01",
+      "secondary_source_url": "https://mobile.reginfo.gov/public/jsp/EO/eoDashboard.jsp"
     },
     {
       "id": "NC-CHARLOTTE-2026-10-25",
@@ -101,7 +261,7 @@
       "category": "Local ordinance / zoning",
       "title": "Redmond publishes proposed permanent drone land-use regulations",
       "summary": "The city posted draft permanent regulations for Planning Commission review beginning October 28, with a November 18 public hearing. The draft is not an adopted final ordinance; interim controls remain the existing framework.",
-      "status": "Draft regulations; hearings scheduled",
+      "status": "Draft; December 16 recommendation scheduled",
       "source_name": "City of Redmond",
       "source_url": "https://www.redmond.gov/2538/Drone-Port-Land-Uses",
       "source_type": "Municipal government",
@@ -112,7 +272,8 @@
         "drone ports"
       ],
       "verified": true,
-      "verified_on": "2026-10-27"
+      "verified_on": "2026-12-01",
+      "secondary_source_url": "https://www.redmond.gov/308/Topics-Under-Review"
     },
     {
       "id": "MA-WESTBORO-BYLAW-2026-10-19",
@@ -123,7 +284,7 @@
       "category": "Local ordinance / zoning",
       "title": "Westborough approves drone bylaw; state review remains pending",
       "summary": "Town Meeting approved the Unmanned Aircraft General Bylaw 510–13 on October 19. It was submitted to the Attorney General October 22; approval from both the Attorney General and MassDOT is required before effectiveness. A zoning appeal is scheduled November 2 and the site-plan hearing was continued to November 10.",
-      "status": "Town-approved; state approvals required",
+      "status": "Town-approved; state approvals still required; site plan withdrawn separately",
       "source_name": "Town of Westborough",
       "source_url": "https://www.westboroughma.gov/1541/Prime-Air-Drone-Delivery-Service-Applica",
       "source_type": "Municipal government",
@@ -134,7 +295,7 @@
         "site plan"
       ],
       "verified": true,
-      "verified_on": "2026-10-27"
+      "verified_on": "2026-12-01"
     },
     {
       "id": "MO-KIRKWOOD-2026-10-15",
